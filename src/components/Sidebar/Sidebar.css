@@ -1,0 +1,74 @@
+.sidebar {
+    min-height: 100vh;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgb(213, 194, 249);
+    padding: 25px 15px;
+}
+
+.sidebar img {
+    width: 20px;
+}
+
+/* New CSS for the top container */
+.sidebar .top {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Adjust this value to control the space between the two icons */
+}
+
+/* This targets the menu icon specifically */
+.sidebar .menu {
+    display: block;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.sidebar .new-chat {
+    /* Removed the margin-top property as gap will handle spacing */
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background-color: rgb(6, 90, 169);
+    border-radius: 50px;
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.sidebar .recent {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar .recent-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.sidebar .recent-entry {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 40px;
+    border-radius: 50px;
+    color: #282828;
+    cursor: pointer;
+}
+.sidebar .recent-entry:hover {
+    background-color: #e2e6eb;
+    border-radius: 50px;
+}
+
+.sidebar .bottom {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar .bottom-item {
+    padding-right: 10px;
+    cursor: pointer;
+}
